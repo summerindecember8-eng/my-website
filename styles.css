@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+    color: #ffffff;
+    background-color: #000000;
+}
+
+/* Screen 1: Full-screen locked welcome view */
+#welcomeScreen {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Screen 2: Solid black, extra-long scrollable canvas */
+#nextScreen {
+    min-height: 1100vh;
+    background-color: #000000;
+    padding-bottom: 120px;
+}
+
+/* Top banner image at the top of Screen 2 */
+.top-banner {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+
+    background-image: linear-gradient(rgba(0, 0, 0, 0.15), #000000), url('bkg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Reusable blocks with a double-layered laced border */
+.content-block {
+    max-width: 800px;
+    margin: 600px auto;
+    padding: 40px;
+    text-align: left;
+    background-color: #080808;
+
+    /* Outer dotted lace edge + inner dashed stitch */
+    border: 4px dotted #e5e5e5;
+    outline: 2px dashed #888888;
+    outline-offset: -12px;
+    border-radius: 16px;
+}
+
+/* Pulls the first section right up under the banner */
+.top-banner + .content-block {
+    margin-top: 20px;
+}
+
+.content-block img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 20px 0;
+    display: block;
+}
+
+/* Makes videos inside sections match your image styling */
+.content-block video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 20px 0;
+    display: block;
+}
+
+/* Makes the Extra Info section text smaller */
+.small-text {
+    font-size: 0.85rem;
+    color: #cccccc;
+}
+
+.small-text h3 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+/* white rounded buttons */
+button {
+    background-color: #ffffff;
+    color: black;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 16px;
+}
+
+button:hover {
+    background-color: #cbcbcb;
+}
